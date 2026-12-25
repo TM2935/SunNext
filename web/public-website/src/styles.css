@@ -1,0 +1,4 @@
+:root{--bg:#fff;--ink:#1c2430;--line:#d5dae1;--sun:#f5b301;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#161b22;--ink:#eef1f5;--line:#3a434f}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,sans-serif}
+main{max-width:42rem;margin:0 auto;padding:1.5rem;min-height:70vh}
